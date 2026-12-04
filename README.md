@@ -1,0 +1,27 @@
+# Hi, I'm Ivan Dmytrenko
+
+**Capital Markets & Regulated Commodity Infrastructure BA / Project Manager (25+ yrs)** | Bridging Regulation, Operations & Code
+
+Based in the Netherlands (EU Temporary Protection — full right to work, no sponsorship required) | [LinkedIn](https://www.linkedin.com/in/ivandmitrenko)
+
+---
+
+### What I Build Here
+
+I publish focused, zero-dependency tools and reference implementations for real operational, regulatory, and post-trade problems in capital markets and financial infrastructure:
+
+- **[isin-validator](https://github.com/dmitrenkoivan/isin-validator)** — Python library & CLI for **ISO 6166 ISIN** validation (Luhn mod-10, ASCII/homoglyph safety, step-by-step documentation).
+- **[iban-validator](https://github.com/dmitrenkoivan/iban-validator)** — Python library & CLI for **ISO 13616 IBAN** validation (Mod 97-10, full 91-country SWIFT Registry length checks).
+- **[isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts)** — Single-file ISIN validators across **8 languages** (`Python`, `JavaScript`, `HTML`, `PHP`, `C#`, `C++`, `Java`, `VBA`).
+- **[iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts)** — Minimal **8-language** IBAN validators (all 91 countries + per-country scripts, including a [live browser version](https://dmitrenkoivan.github.io/iban-validation-scripts/html/)).
+
+*Upcoming repositories:* Ukrainian EDRPOU validator, NBU (`bank.gov.ua`) Open API data pipelines, and synthetic trade / non-trade custody operations reconciliation.
+
+---
+
+### Domain & Technical Background
+
+- **Capital Markets & Infrastructure:** Stock & derivatives exchanges, CSD, CCP, trade repositories, brokerage, depository & post-trade settlement, FIX Protocol, KYC/AML, market surveillance, grain & energy derivatives.
+- **Data & Engineering:** Python, SQL (MySQL, PostgreSQL, SQLite), R (`tidyverse`, `ggplot2`), Tableau, Excel/VBA, PHP, HTML5/JavaScript, Git/GitHub, Jira/Confluence; code review in C#, C++, Java.
+
+![Profile Views](https://komarev.com/ghpvc/?username=dmitrenkoivan&style=flat-square&color=0f172a)
