@@ -13,8 +13,8 @@ I publish focused, zero-dependency tools and reference implementations for real 
 - **[isin-enricher](https://github.com/dmitrenkoivan/isin-enricher)** — Zero-dependency Python tool that validates ISINs and enriches them **live** via **OpenFIGI** (instrument/FIGI/ticker) and **GLEIF** (issuer LEI/legal name/HQ) with no local database copy.
 - **[isin-validator](https://github.com/dmitrenkoivan/isin-validator)** — Python library & CLI for **ISO 6166 ISIN** validation (Luhn mod-10, ASCII/homoglyph safety, step-by-step documentation).
 - **[iban-validator](https://github.com/dmitrenkoivan/iban-validator)** — Python library & CLI for **ISO 13616 IBAN** validation (Mod 97-10, full 91-country SWIFT Registry length checks).
-- **[isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts)** — Single-file ISIN validators across **8 languages** (`Python`, `JavaScript`, `HTML`, `PHP`, `C#`, `C++`, `Java`, `VBA`).
-- **[iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts)** — Minimal **8-language** IBAN validators (all 91 countries + per-country scripts, including a [live browser version](https://dmitrenkoivan.github.io/iban-validation-scripts/html/)).
+- **[isin-validation-scripts](https://github.com/dmitrenkoivan/isin-validation-scripts)** — Single-file ISIN validators across **9 languages** (`Python`, `JavaScript`, `HTML`, `PHP`, `C#`, `C++`, `Java`, `Go`, `VBA`).
+- **[iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts)** — Minimal **9-language** IBAN validators (all 91 countries + per-country scripts, including a [live browser version](https://dmitrenkoivan.github.io/iban-validation-scripts/html/)).
 
 *Upcoming repositories:* Ukrainian EDRPOU validator, NBU (`bank.gov.ua`) Open API data pipelines, and synthetic trade / non-trade custody operations reconciliation.
 
