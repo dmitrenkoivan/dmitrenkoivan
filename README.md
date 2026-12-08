@@ -11,6 +11,8 @@ Based in the Netherlands (EU Temporary Protection — full right to work, no spo
 I publish focused, zero-dependency tools and reference implementations for real operational, regulatory, and post-trade problems in capital markets and financial infrastructure:
 
 - **[iban-bank-lookup](https://github.com/dmitrenkoivan/iban-bank-lookup)** — Zero-dependency Python tool that validates IBANs and fetches live bank/BIC/EDRPOU details via **OpenIBAN** (SEPA/EU) and **NBU `bank.gov.ua`** (`UA`) with no local database.
+- **[ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup)** — Live Ukrainian bank directory lookup via **NBU `bank.gov.ua`** by IBAN, MFO, EDRPOU, or bank name.
+- **[nbu-fx-rates](https://github.com/dmitrenkoivan/nbu-fx-rates)** — Live **NBU `bank.gov.ua`** official UAH exchange-rate importer with CSV/JSON export (EN/UA docs).
 - **[isin-enricher](https://github.com/dmitrenkoivan/isin-enricher)** — Zero-dependency Python tool that validates ISINs and enriches them **live** via **OpenFIGI** (instrument/FIGI/ticker) and **GLEIF** (issuer LEI/legal name/HQ) with no local database copy.
 - **[isin-validator](https://github.com/dmitrenkoivan/isin-validator)** — Python library & CLI for **ISO 6166 ISIN** validation (Luhn mod-10, ASCII/homoglyph safety, step-by-step documentation).
 - **[iban-validator](https://github.com/dmitrenkoivan/iban-validator)** — Python library & CLI for **ISO 13616 IBAN** validation (Mod 97-10, full 91-country SWIFT Registry length checks).
