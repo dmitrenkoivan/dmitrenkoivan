@@ -14,6 +14,7 @@ I publish focused, zero-dependency tools and reference implementations for real 
 - **[ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup)** — Live Ukrainian bank directory lookup via **NBU `bank.gov.ua`** by IBAN, MFO, EDRPOU, or bank name.
 - **[nbu-fx-rates](https://github.com/dmitrenkoivan/nbu-fx-rates)** — Live **NBU `bank.gov.ua`** official UAH exchange-rate importer with CSV/JSON export (EN/UA docs).
 - **[nbu-fx-rates-web](https://github.com/dmitrenkoivan/nbu-fx-rates-web)** — Light HTML + JS live viewer for NBU official exchange rates ([live demo](https://dmitrenkoivan.github.io/nbu-fx-rates-web/)).
+- **[nbu-fx-rates-php](https://github.com/dmitrenkoivan/nbu-fx-rates-php)** — PHP (5.0 – 8.4) CLI & Web importer for NBU official exchange rates (EN/UA docs).
 - **[isin-enricher](https://github.com/dmitrenkoivan/isin-enricher)** — Zero-dependency Python tool that validates ISINs and enriches them **live** via **OpenFIGI** (instrument/FIGI/ticker) and **GLEIF** (issuer LEI/legal name/HQ) with no local database copy.
 - **[isin-validator](https://github.com/dmitrenkoivan/isin-validator)** — Python library & CLI for **ISO 6166 ISIN** validation (Luhn mod-10, ASCII/homoglyph safety, step-by-step documentation).
 - **[iban-validator](https://github.com/dmitrenkoivan/iban-validator)** — Python library & CLI for **ISO 13616 IBAN** validation (Mod 97-10, full 91-country SWIFT Registry length checks).
