@@ -24,6 +24,7 @@ All public repositories below are released under the **Apache License 2.0** (wit
 - **[nbu-fx-rates-web](https://github.com/dmitrenkoivan/nbu-fx-rates-web)** — Light HTML + JS live viewer & Node.js script for NBU official exchange rates ([live demo](https://dmitrenkoivan.github.io/nbu-fx-rates-web/)).
 - **[nbu-fx-rates-php](https://github.com/dmitrenkoivan/nbu-fx-rates-php)** — **PHP 5.0 – 8.4** CLI & Web importer for NBU official exchange rates (EN/UA docs).
 - **[nbu-currencies-parser-php](https://github.com/dmitrenkoivan/nbu-currencies-parser-php)** — **PHP 5.0 – 8.4** HTML parser for all active & historical NBU currency codes and names (`bank.gov.ua`).
+- **[nbu-uonia-php](https://github.com/dmitrenkoivan/nbu-uonia-php)** — **PHP 5.6 – 8.4** CLI, Web & library fetcher for the NBU **UONIA** overnight interbank rate (`bank.gov.ua`).
 
 #### 3. Messaging & Automation
 - **[telegram-html-poster-php](https://github.com/dmitrenkoivan/telegram-html-poster-php)** — **PHP 5.0 – 8.4** CLI & library to post HTML-formatted messages to Telegram via Bot API (EN/UA docs).
