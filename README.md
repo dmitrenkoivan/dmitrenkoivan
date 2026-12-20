@@ -30,6 +30,9 @@ All public repositories below are released under the **Apache License 2.0** (wit
 #### 3. Messaging & Automation
 - **[telegram-html-poster-php](https://github.com/dmitrenkoivan/telegram-html-poster-php)** — **PHP 5.0 – 8.4** CLI & library to post HTML-formatted messages to Telegram via Bot API (EN/UA docs).
 
+#### 4. Digital Garden / TIL
+- **[til](https://github.com/dmitrenkoivan/til)** — Today I Learned (Digital Garden): short notes & tips on capital markets, NBU Open Data, PHP 5.0–8.4, Python, and Git.
+
 ---
 
 ### Domain & Technical Background
