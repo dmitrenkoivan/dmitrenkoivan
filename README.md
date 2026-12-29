@@ -17,6 +17,7 @@ All public repositories below are released under the **Apache License 2.0** (wit
 - **[iban-validator](https://github.com/dmitrenkoivan/iban-validator)** — Python library & CLI for **ISO 13616 IBAN** validation (Mod 97-10) across **91 countries**.
 - **[iban-validation-scripts](https://github.com/dmitrenkoivan/iban-validation-scripts)** — Minimal **9-language** IBAN validators (all 91 countries + per-country scripts + [live browser demo](https://dmitrenkoivan.github.io/iban-validation-scripts/html/)).
 - **[iban-bank-lookup](https://github.com/dmitrenkoivan/iban-bank-lookup)** — Live IBAN bank/BIC/EDRPOU lookup via **OpenIBAN** (SEPA/EU) and **NBU `bank.gov.ua`** (`UA`) with no local database.
+- **[edrpou-validator-js](https://github.com/dmitrenkoivan/edrpou-validator-js)** — Zero-dependency JavaScript (Node.js & browser) validator for **8-digit Ukrainian EDRPOU** codes.
 
 #### 2. National Bank of Ukraine (`bank.gov.ua`) & Banking Data
 - **[ua-bank-lookup](https://github.com/dmitrenkoivan/ua-bank-lookup)** — Live Ukrainian bank directory lookup via **NBU `bank.gov.ua`** by IBAN, MFO, EDRPOU, or bank name.
